@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UWOSLAB Archive · Desktop editing tool</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<nav><a class="brand" href="./">UWOSLAB Archive</a><a href="privacy.html">Privacy policy</a></nav>
+<main>
+<p class="label">Desktop tool for fan edits</p>
+<h1>UWOSLAB Archive</h1>
+<p class="lead">Find a moment in a long broadcast and bring it into the edit with each audio track intact.</p>
+<p>UWOSLAB Archive is a personal desktop tool for making fan videos from recordings shared with the editor by permission. This site explains how the tool works. It hosts no footage and has no sign-in form.</p>
+<h2>How the editor uses it</h2>
+<p>The editor picks a recording and a time range. The tool checks the local editing library first. If the source is missing there, it can read the recording index and the selected part of the video from Google Drive through rclone. It saves the excerpt and its timing information for reuse.</p>
+<h2>Why it asks for Google Drive access</h2>
+<p>The tool needs to locate existing shared recordings, check file details and download video data. Google grants read-only access to all Drive files the signed-in account can see. The editing workflow is limited to the designated UWOSLAB archive and the editor’s own copies of its recordings.</p>
+<aside>The connection cannot upload, change, share or delete Drive files. Google handles authorization on the editor’s computer.</aside>
+<p>Read the <a href="privacy.html">privacy policy</a> for information about storage, deletion and revoking access.</p>
+</main>
+<footer><span>Independent fan project</span><a href="https://github.com/pzzzy/uwoslab-archive/issues">Contact the maintainer</a></footer>
+</body>
+</html>
